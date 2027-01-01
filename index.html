@@ -130,7 +130,7 @@
         header {
             background: rgba(255, 255, 255, 0.94);
             backdrop-filter: blur(14px);
-            height: 70px;
+            height: 68px;
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -156,9 +156,9 @@
 
         .c-icon {
             background: var(--p);
-            width: 44px;
-            height: 44px;
-            border-radius: 14px;
+            width: 42px;
+            height: 42px;
+            border-radius: 13px;
             display: flex;
             align-items: center;
             justify-content: center;
@@ -172,33 +172,35 @@
         .hero-strip {
             background: var(--w);
             border-bottom: 1px solid var(--border);
-            padding: 14px 18px 12px;
+            padding: 10px 16px;
             text-align: center;
         }
         .hero-strip h1 {
             color: var(--p);
-            font-size: 17px;
+            font-size: 16px;
             font-weight: 900;
             letter-spacing: -0.2px;
-            margin-bottom: 8px;
         }
+
         .trust-strip {
-            display: inline-flex;
+            display: flex;
             flex-wrap: wrap;
             justify-content: center;
             gap: 8px;
+            margin: 22px auto 0;
+            max-width: 780px;
         }
         .trust-chip {
-            font-size: 11px;
+            font-size: 11.5px;
             font-weight: 700;
             color: var(--gray);
-            background: #f8fafc;
+            background: var(--w);
             border: 1px solid var(--border);
-            padding: 4px 10px;
+            padding: 6px 12px;
             border-radius: 999px;
             display: inline-flex;
             align-items: center;
-            gap: 5px;
+            gap: 6px;
         }
         .trust-chip i { color: var(--s); }
 
@@ -206,14 +208,14 @@
             padding: 10px 18px;
             background: var(--w);
             position: sticky;
-            top: 70px;
+            top: 68px;
             z-index: 998;
             border-bottom: 1px solid var(--border);
         }
         .search-box { position: relative; max-width: 1200px; margin: 0 auto; }
         .search-box input {
             width: 100%;
-            padding: 11px 18px 11px 42px;
+            padding: 10px 18px 10px 42px;
             border-radius: 14px;
             border: 1px solid var(--border);
             background: #f8fafc;
@@ -241,7 +243,7 @@
             padding: 10px 18px;
             background: var(--w);
             position: sticky;
-            top: 132px;
+            top: 128px;
             z-index: 997;
             scrollbar-width: none;
             border-bottom: 1px solid var(--border);
@@ -374,7 +376,7 @@
         .trust-badges i { color: var(--s); }
 
         .wholesale-footer-box {
-            margin: 26px auto 0;
+            margin: 16px auto 0;
             max-width: 780px;
             padding: 22px 20px;
             background: var(--w);
@@ -480,9 +482,9 @@
 
         .fab-btn {
             position: fixed;
-            right: 18px;
-            width: 52px;
-            height: 52px;
+            right: 16px;
+            width: 50px;
+            height: 50px;
             border-radius: 50%;
             display: flex;
             align-items: center;
@@ -494,17 +496,17 @@
             transition: transform 0.2s ease;
         }
         .fab-btn:hover { transform: scale(1.05); }
-        .fab-call { bottom: 84px; background: var(--p); font-size: 21px; }
-        .fab-wa { bottom: 20px; background: #22c55e; font-size: 25px; }
+        .fab-call { bottom: 82px; background: var(--p); font-size: 20px; }
+        .fab-wa { bottom: 20px; background: #22c55e; font-size: 24px; }
 
         @media (max-width: 600px) {
-            .cnt { padding: 14px 12px 92px; }
+            .cnt { padding: 14px 10px 92px; }
             .grid { gap: 10px; }
             .card { padding: 10px; border-radius: 16px; }
             .img-h { height: 122px; }
-            .fab-btn { right: 10px; width: 46px; height: 46px; }
-            .fab-call { bottom: 74px; font-size: 18px; }
-            .fab-wa { bottom: 18px; font-size: 22px; }
+            .fab-btn { right: 8px; width: 42px; height: 42px; }
+            .fab-call { bottom: 70px; font-size: 17px; }
+            .fab-wa { bottom: 18px; font-size: 20px; }
         }
     </style>
 </head>
@@ -521,16 +523,11 @@
         <span>توصيل سريع للقاهرة والجيزة</span>
     </div>
 
-    <div style="width: 44px;"></div>
+    <div style="width: 42px;"></div>
 </header>
 
 <div class="hero-strip">
     <h1>كراسي متحركة ومستلزمات طبية — Em Medical</h1>
-    <div class="trust-strip">
-        <span class="trust-chip"><i class="fas fa-money-bill-wave"></i> دفع عند الاستلام</span>
-        <span class="trust-chip"><i class="fas fa-shield-check"></i> منتجات أصلية</span>
-        <span class="trust-chip"><i class="fas fa-map-marker-alt"></i> القاهرة والجيزة والمحافظات</span>
-    </div>
 </div>
 
 <div class="search-container">
@@ -552,6 +549,12 @@
 <div class="cnt">
     <div class="grid" id="products-grid"></div>
 
+    <div class="trust-strip">
+        <span class="trust-chip"><i class="fas fa-money-bill-wave"></i> دفع عند الاستلام</span>
+        <span class="trust-chip"><i class="fas fa-shield-check"></i> منتجات أصلية</span>
+        <span class="trust-chip"><i class="fas fa-map-marker-alt"></i> القاهرة والجيزة وباقي المحافظات</span>
+    </div>
+
     <div class="wholesale-footer-box">
         <h4><i class="fas fa-box-open"></i> متوفر أسعار خاصة للكميات</h4>
         <p>تواصل معنا مباشرة للحصول على عرض سعر خاص بالموزعين والصيدليات.</p>
@@ -569,7 +572,7 @@
             <div style="margin-top:12px;">
                 <div class="faq-item">
                     <div class="faq-q">المقاسات والأجهزة المتوفرة</div>
-                    <div class="faq-a">كراسي كهربائية 56 سم، ستاندر 47 سم، أطفال 40 سم، أجهزة ضغط ناطقة، نيبولايزر، ومساج في القاهرة والجيزة مع دفع عند الاستلام.</div>
+                    <div class="faq-a">كراسي كهربائية 56 سم، ستاندر 47 سم، أطفال 40 سم، أجهزة ضغط ناطقة، نيبولايزر، ومساج في القاهرة والجيزة وباقي المحافظات مع دفع عند الاستلام.</div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-q">إيه الفرق بين الكرسي المتحرك الكهربائي والستاندر والأطفال؟</div>
