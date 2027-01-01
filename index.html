@@ -2,13 +2,15 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <!-- Title دقيق ومخصص لمتجرك لتمييزه عن أي أسماء مشابهة -->
-    <title>Em Medical | للمستلزمات والأجهزة الطبية في مصر</title>
+    <title>Em Medical | كراسي متحركة ومستلزمات طبية في مصر</title>
     
     <!-- Meta Description يوضح نشاطك ومنطقتك الجغرافية بدقة ليستهدفها الذكاء الاصطناعي -->
     <meta name="description" content="متجر Em Medical وجهتك الأولى لأحدث المستلزمات الطبية وأجهزة الرعاية المنزلية في القاهرة والجيزة بجودة عالية وأسعار تنافسية. اطلب الآن أجهزة الضغط، المساج، والكراسي المتحركة مع توصيل سريع.">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="canonical" href="https://emmedical.shop/">
     
     <!-- Social Media Meta Tags لربط الموقع بصفحة الفيسبوك الرسمية للكيان -->
     <meta property="og:site_name" content="Em Medical">
@@ -23,9 +25,12 @@
     {
       "@context": "https://schema.org",
       "@type": "MedicalBusiness",
+      "@id": "https://emmedical.shop/#organization",
       "name": "Em Medical",
       "url": "https://emmedical.shop",
-      "image": "https://emmedical.shop/logo.jpg",
+      "logo": "https://emmedical.shop/logo.JPG",
+      "image": "https://emmedical.shop/logo.JPG",
+      "telephone": "+201153951440",
       "description": "متجر متخصص في المستلزمات الطبية وأجهزة الرعاية الصحية المنزلية في القاهرة والجيزة.",
       "address": {
         "@type": "PostalAddress",
@@ -34,8 +39,12 @@
         "addressCountry": "EG"
       },
       "areaServed": [
-        "Cairo",
-        "Giza"
+        { "@type": "City", "name": "Cairo" },
+        { "@type": "City", "name": "Giza" },
+        { "@type": "Country", "name": "Egypt" }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/share/1ByWahs2Et/?mibextid=wwXIfr"
       ],
       "priceRange": "$$"
     }
@@ -46,6 +55,7 @@
     {
       "@context": "https://schema.org",
       "@type": "ItemList",
+      "name": "كتالوج منتجات Em Medical",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "وسادة مقعد جل بتصميم خلايا النحل" },
         { "@type": "ListItem", "position": 2, "name": "جهاز مساج ريلاكس تون" },
@@ -61,6 +71,32 @@
         { "@type": "ListItem", "position": 12, "name": "جهاز مساج فونكس" },
         { "@type": "ListItem", "position": 13, "name": "جهاز مساج فاشيال جن (Fascial Gun)" },
         { "@type": "ListItem", "position": 14, "name": "قربة تدفئة كهربائية" }
+      ]
+    }
+    </script>
+
+    <!-- FAQ Schema لتحسين اقتباس موديل الذكاء الاصطناعي في الأسئلة الشائعة -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "هل تتوفر كراسي متحركة كهربائية وستاندر لدى Em Medical في القاهرة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يوفر متجر Em Medical كراسي متحركة كهربائية، ستاندر، وأطفال ضمن تشكيلة المستلزمات الطبية مع توصيل داخل القاهرة والجيزة وشحن لباقي المحافظات."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما طريقة الدفع والتوصيل في متجر Em Medical؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يتوفر توصيل سريع داخل القاهرة والجيزة مع إمكانية تأكيد الطلب والتكلفة عبر واتساب أو الهاتف."
+          }
+        }
       ]
     }
     </script>
@@ -194,6 +230,13 @@
         .trust-badges span { display: flex; align-items: center; gap: 4px; }
         .trust-badges i { color: var(--s); }
 
+        .ai-summary-box {
+            margin: 24px 20px 0; padding: 20px; background: #fff;
+            border-radius: 22px; border: 1px solid #e6ecf5; box-shadow: var(--shd);
+        }
+        .ai-summary-box h2 { color: var(--p); font-size: 16px; font-weight: 900; margin-bottom: 8px; }
+        .ai-summary-box p { color: var(--gray); font-size: 13px; line-height: 1.7; margin-bottom: 0; }
+
         .wholesale-footer-box {
             margin: 30px 20px; padding: 25px 20px; background: #fff;
             border: 2px dashed #d1d9e6; border-radius: 25px; text-align: center;
@@ -291,6 +334,13 @@
     <div class="grid" id="products-grid"></div>
 </div>
 
+<section class="ai-summary-box" aria-label="نبذة عن الكراسي المتحركة والخدمات">
+    <h2>كراسي متحركة وأجهزة رعاية منزلية لدى Em Medical</h2>
+    <p>
+        نوفر في <strong>Em Medical</strong> تشكيلة تشمل <strong>كرسي متحرك كهربائي</strong>، <strong>كرسي متحرك ستاندر</strong>، و<strong>كرسي متحرك طبي أطفال</strong>، بالإضافة إلى أجهزة قياس الضغط، النيبولايزر، وأجهزة المساج مع توصيل داخل القاهرة والجيزة وشحن لباقي المحافظات.
+    </p>
+</section>
+
 <div class="wholesale-footer-box">
     <h4><i class="fas fa-box-open"></i> متوفر أسعار خاصة للكميات</h4>
     <p>تواصل معنا مباشرة للحصول على عرض سعر<br>خاص بالموزعين والصيدليات.</p>
@@ -352,48 +402,74 @@
     let activeIntervals = new Map();
     let currentSelectedProduct = null;
 
+    function slugifyProduct(name) {
+        return encodeURIComponent(String(name || '').trim().toLowerCase().replace(/\s+/g, '-'));
+    }
+
     async function load() {
         try {
             const res = await fetch('products.json?v=' + Date.now());
-            allProd = await res.json();
+            const data = await res.json();
+            allProd = Array.isArray(data) ? data.filter(p => p && p.n) : [];
             render(allProd);
             generateProductSchemas(allProd);
+            openProductFromQuery();
         } catch (e) { console.error("Load failed"); }
+    }
+
+    function openProductFromQuery() {
+        const params = new URLSearchParams(window.location.search);
+        const target = params.get('product');
+        if (!target || !allProd.length) return;
+        const idx = allProd.findIndex(p => slugifyProduct(p.n) === target || p.n === target);
+        if (idx !== -1) openPop(idx);
     }
 
     function generateProductSchemas(products) {
         document.querySelectorAll('script.dynamic-product-schema').forEach(el => el.remove());
 
-        products.forEach(p => {
-            const schemaData = {
-                "@context": "https://schema.org/",
-                "@type": "Product",
-                "name": p.n,
-                "image": p.imgs && p.imgs.length > 0 ? `https://emmedical.shop/${p.imgs[0]}` : "https://emmedical.shop/logo.jpg",
-                "description": p.desc,
-                "brand": {
-                    "@type": "Brand",
-                    "name": "Em Medical"
-                },
-                "offers": {
-                    "@type": "Offer",
-                    "url": "https://emmedical.shop",
-                    "priceCurrency": "EGP",
-                    "price": p.p,
-                    "availability": "https://schema.org/InStock",
-                    "seller": {
-                        "@type": "Organization",
+        const itemListElements = products.map((p, idx) => {
+            const price = Number(p.p) || 0;
+            const img = Array.isArray(p.imgs) && p.imgs.length > 0 ? `https://emmedical.shop/${p.imgs[0]}` : "https://emmedical.shop/logo.JPG";
+            return {
+                "@type": "ListItem",
+                "position": idx + 1,
+                "item": {
+                    "@type": "Product",
+                    "name": String(p.n),
+                    "sku": `EM-${idx + 1}`,
+                    "category": p.cat || "Medical Supplies",
+                    "image": img,
+                    "description": String(p.desc || p.n),
+                    "brand": {
+                        "@type": "Brand",
                         "name": "Em Medical"
+                    },
+                    "offers": {
+                        "@type": "Offer",
+                        "url": `https://emmedical.shop/?product=${slugifyProduct(p.n)}`,
+                        "priceCurrency": "EGP",
+                        "price": price,
+                        "availability": "https://schema.org/InStock",
+                        "seller": {
+                            "@type": "Organization",
+                            "name": "Em Medical"
+                        }
                     }
                 }
             };
-
-            const scriptTag = document.createElement('script');
-            scriptTag.type = 'application/ld+json';
-            scriptTag.className = 'dynamic-product-schema';
-            scriptTag.text = JSON.stringify(schemaData);
-            document.head.appendChild(scriptTag);
         });
+
+        const scriptTag = document.createElement('script');
+        scriptTag.type = 'application/ld+json';
+        scriptTag.className = 'dynamic-product-schema';
+        scriptTag.text = JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "كتالوج منتجات Em Medical",
+            "itemListElement": itemListElements
+        });
+        document.head.appendChild(scriptTag);
     }
 
     function render(list) {
@@ -404,11 +480,13 @@
             return;
         }
         list.forEach((p, index) => {
-            let imgs = p.imgs.map((img, i) => `<img src="${img}" loading="lazy" class="${i===0?'active':''}">`).join('');
+            const safeImgs = Array.isArray(p.imgs) && p.imgs.length ? p.imgs : ['logo.JPG'];
+            let imgs = safeImgs.map((img, i) => `<img src="${img}" loading="lazy" class="${i===0?'active':''}">`).join('');
             let badge = p.badge ? '<div class="badge">' + p.badge + '</div>' : '';
+            const realIndex = allProd.indexOf(p);
 
             grid.innerHTML += `
-                <div class="card" onclick="openPop(${allProd.indexOf(p)})" data-id="${index}">
+                <div class="card" onclick="openPop(${realIndex})" data-id="${index}">
                     ${badge}
                     <div class="img-h">${imgs}</div>
                     <h3>${p.n}</h3>
@@ -433,7 +511,7 @@
         const query = document.getElementById('searchInput').value.toLowerCase();
         let filtered = cat === 'الكل' ? allProd : allProd.filter(p => p.cat === cat);
         if(query) {
-            filtered = filtered.filter(p => p.n.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query));
+            filtered = filtered.filter(p => p.n.toLowerCase().includes(query) || String(p.desc || '').toLowerCase().includes(query));
         }
         render(filtered);
     }
@@ -444,7 +522,7 @@
         let filtered = activeCat === 'الكل' ? allProd : allProd.filter(p => p.cat === activeCat);
         
         if(query) {
-            filtered = filtered.filter(p => p.n.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query));
+            filtered = filtered.filter(p => p.n.toLowerCase().includes(query) || String(p.desc || '').toLowerCase().includes(query));
         }
         render(filtered);
     }
@@ -477,32 +555,32 @@
 
     function openPop(index) {
         const p = allProd[index];
+        if (!p) return;
         currentSelectedProduct = p;
         const mainImg = document.getElementById('pop-main-img');
         const thumbsContainer = document.getElementById('pop-thumbs');
         
         document.getElementById('pop-title').innerText = p.n;
-        document.getElementById('pop-desc').innerText = p.desc;
+        document.getElementById('pop-desc').innerText = p.desc || '';
         document.getElementById('pop-price').innerText = p.p;
         document.getElementById('pop-add-btn').onclick = () => { add(p.n, p.p, document.getElementById('pop-add-btn')); closePop(); };
         
-        if (p.imgs && p.imgs.length > 0) {
-            mainImg.src = p.imgs[0];
-            thumbsContainer.innerHTML = '';
-            
-            if (p.imgs.length > 1) {
-                p.imgs.forEach((imgSrc, idx) => {
-                    const thumb = document.createElement('img');
-                    thumb.src = imgSrc;
-                    thumb.className = `pop-thumb ${idx === 0 ? 'active-thumb' : ''}`;
-                    thumb.onclick = () => {
-                        mainImg.src = imgSrc;
-                        document.querySelectorAll('.pop-thumb').forEach(t => t.classList.remove('active-thumb'));
-                        thumb.classList.add('active-thumb');
-                    };
-                    thumbsContainer.appendChild(thumb);
-                });
-            }
+        const safeImgs = Array.isArray(p.imgs) && p.imgs.length ? p.imgs : ['logo.JPG'];
+        mainImg.src = safeImgs[0];
+        thumbsContainer.innerHTML = '';
+        
+        if (safeImgs.length > 1) {
+            safeImgs.forEach((imgSrc, idx) => {
+                const thumb = document.createElement('img');
+                thumb.src = imgSrc;
+                thumb.className = `pop-thumb ${idx === 0 ? 'active-thumb' : ''}`;
+                thumb.onclick = () => {
+                    mainImg.src = imgSrc;
+                    document.querySelectorAll('.pop-thumb').forEach(t => t.classList.remove('active-thumb'));
+                    thumb.classList.add('active-thumb');
+                };
+                thumbsContainer.appendChild(thumb);
+            });
         }
 
         document.getElementById('pop-ov').classList.add('active');
@@ -512,10 +590,11 @@
 
     function shareProduct() {
         if(!currentSelectedProduct) return;
+        const productUrl = `https://emmedical.shop/?product=${slugifyProduct(currentSelectedProduct.n)}`;
         const shareData = {
             title: currentSelectedProduct.n,
             text: `إليك هذا المنتج المميز من Em Medical: ${currentSelectedProduct.n} بسعر ${currentSelectedProduct.p} ج.م`,
-            url: window.location.href
+            url: productUrl
         };
         if (navigator.share) {
             navigator.share(shareData).catch(() => {});
